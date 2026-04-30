@@ -1,0 +1,23 @@
+[
+    {
+        "value": "8.8.8.8",
+        "type": "IP",
+        "status": "clean",
+        "detections": 0,
+        "date": "2026-04-29T16:43:27.210334"
+    },
+    {
+        "value": "192.168.0.1",
+        "type": "IP",
+        "status": "clean",
+        "detections": 0,
+        "date": "2026-04-29T16:43:27.210334"
+    },
+    {
+        "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "type": "HASH",
+        "status": "clean",
+        "detections": 0,
+        "date": "2026-04-29T16:43:27.210334"
+    }
+]
